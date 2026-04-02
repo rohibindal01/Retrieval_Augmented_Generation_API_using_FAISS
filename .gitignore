@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Env
+.env
+
+# FAISS index (large binary)
+faiss_index/
+
+# Data (may contain sensitive docs — add explicitly if needed)
+data/*.pdf
+data/*.txt
+data/*.md
+
+# Misc
+.DS_Store
+*.log
