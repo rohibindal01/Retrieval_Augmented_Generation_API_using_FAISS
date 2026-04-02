@@ -148,7 +148,3 @@ Document (.pdf / .txt / .md)
 ## 📦 Supported File Types
 
 `.txt` · `.md` · `.pdf` (text-based)
-
-## 📄 License
-
-MIT
